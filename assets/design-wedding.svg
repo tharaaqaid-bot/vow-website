@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Wedding invitation design preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7EEDD"/><stop offset="1" stop-color="#EFDFC4"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B08746"/><stop offset="1" stop-color="#E2C98F"/></linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <rect x="58" y="26" width="364" height="308" rx="150" fill="#FFFCF6" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M78 300V150a162 162 0 0 1 324 0v150" fill="none" stroke="#D8B978" stroke-width="1"/>
+  <g fill="none" stroke="url(#gold)" stroke-width="1.2">
+    <path d="M92 78c18 4 28 16 30 34M388 78c-18 4-28 16-30 34"/>
+    <path d="M104 96c-14 6-18 18-14 30M376 96c14 6 18 18 14 30"/>
+  </g>
+  <g fill="#B08746" opacity=".75">
+    <circle cx="122" cy="112" r="3"/><circle cx="358" cy="112" r="3"/>
+    <circle cx="110" cy="126" r="2"/><circle cx="370" cy="126" r="2"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="240" y="122" font-family="Georgia, serif" font-size="11" letter-spacing="4" fill="#8A682F">WEDDING</text>
+    <text x="240" y="184" font-family="Tahoma, Arial, sans-serif" font-size="46" fill="#5A3E2B">زفاف</text>
+    <text x="240" y="220" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#75614F">Layla &amp; Omar</text>
+    <path d="M180 244h120" stroke="url(#gold)"/>
+    <text x="240" y="278" font-family="Tahoma, Arial, sans-serif" font-size="13" fill="#6B513E">١٢ يونيو · ٧ مساءً</text>
+  </g>
+</svg>

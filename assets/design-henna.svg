@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Henna night invitation design preview">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F6E6CE"/><stop offset="1" stop-color="#E9CFA9"/></linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#B08746" opacity=".28"/></pattern>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg3)"/>
+  <rect width="480" height="360" fill="url(#dots)"/>
+  <g transform="translate(240 180)" fill="none" stroke="#9C7637" stroke-width="1.2" opacity=".85">
+    <circle r="118"/><circle r="104" stroke-dasharray="3 6"/>
+    <path d="M0-96l14 24 28-6-8 28 24 14-24 14 8 28-28-6-14 24-14-24-28 6 8-28-24-14 24-14-8-28 28 6Z"/>
+    <circle r="58"/><circle r="46" stroke-dasharray="2 5"/>
+  </g>
+  <rect x="120" y="112" width="240" height="136" rx="6" fill="#FFFCF6" stroke="#B08746" stroke-width="1.4"/>
+  <g text-anchor="middle">
+    <text x="240" y="156" font-family="Georgia, serif" font-size="11" letter-spacing="4" fill="#8A682F">HENNA NIGHT</text>
+    <text x="240" y="206" font-family="Tahoma, Arial, sans-serif" font-size="36" fill="#5A3E2B">ليلة حنة</text>
+    <text x="240" y="232" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#75614F">an evening of colour &amp; joy</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Event announcement design preview">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7EEDA"/><stop offset="1" stop-color="#E7D5B7"/></linearGradient>
+    <linearGradient id="gold5" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B08746"/><stop offset="1" stop-color="#E4CD97"/></linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg5)"/>
+  <rect x="70" y="52" width="340" height="256" rx="10" fill="#FFFCF6" stroke="url(#gold5)" stroke-width="1.6"/>
+  <path d="M70 52h340l-170 132Z" fill="#F0E2C9" stroke="url(#gold5)" stroke-width="1"/>
+  <path d="M70 308l170-124 170 124" fill="none" stroke="url(#gold5)" stroke-width="1"/>
+  <path d="M240 184l-18-18 18-14 18 14Z" fill="#B08746"/>
+  <path d="M240 152v-26" stroke="#B08746" stroke-width="1.4"/>
+  <g text-anchor="middle">
+    <text x="240" y="248" font-family="Tahoma, Arial, sans-serif" font-size="40" fill="#5A3E2B">إعلان</text>
+    <text x="240" y="276" font-family="Georgia, serif" font-size="12" letter-spacing="4" fill="#8A682F">EVENT ANNOUNCEMENT</text>
+  </g>
+  <g fill="none" stroke="#B08746" stroke-width="1" opacity=".7">
+    <path d="M96 84h16M368 84h16M96 288h16M368 288h16"/>
+  </g>
+</svg>
